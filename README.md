@@ -4,7 +4,7 @@
 ![](https://img.shields.io/endpoint?url=https%3A%2F%2Ffoundryshields.com%2Fsystem%3FnameType%3Dfull%26showVersion%3D1%26style%3Dflat%26url%3Dhttps%3A%2F%2Fraw.githubusercontent.com%2Fdelgar89%2Fcamera-tweaks%2Fmain%2Fmodule.json)
 [![Forge Installs](https://img.shields.io/badge/dynamic/json?label=Forge%20Installs&query=package.installs&suffix=%25&url=https%3A%2F%2Fforge-vtt.com%2Fapi%2Fbazaar%2Fpackage%2Fcamera-tweaks&colorB=4aa94a)](https://forge-vtt.com/bazaar#package=camera-tweaks)
 
-# Hide Mic Icon, Hide Camera & Fullscreen
+# Camera Tweaks: Hide Mic Icon, Hide Camera & Fullscreen
 
 Do you use Discord for voice chat, but your camera frames show a crossed out microphone icon? This module will help you.
 

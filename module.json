@@ -1,6 +1,6 @@
 {
   "id": "camera-tweaks",
-  "title": "Hide Mic Icon, Hide Camera & Fullscreen",
+  "title": "Camera Tweaks: Hide Mic Icon, Hide Camera & Fullscreen",
   "description": "Hide mic icon from camera frame, hide or show own camera, toggle fullscreen.",
   "version": "1.0.0",
   "compatibility": {
