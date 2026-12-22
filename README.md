@@ -8,7 +8,7 @@
 
 **Do you talk on Discord and use Foundry only for cameras? Tired of the crossed out microphone icon on every camera frame?**
 
-<img src="docs/no-more.png" alt="Camera frame with an arrow pointing at the muted microphone icon and the words NO MORE" width="460">
+<img src="docs/no-more.gif" alt="The muted microphone icon disappears from a camera frame" width="460">
 
 This module hides it, so all you see is your players.
 It also lets you hide your own camera and switch to fullscreen, which frees up space on smaller screens.
