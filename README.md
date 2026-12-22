@@ -1,3 +1,4 @@
+![Installs](https://img.shields.io/github/downloads/delgar89/camera-tweaks/module.zip?color=purple&label=Installs&displayAssetName=false)
 ![GitHub All Releases](https://img.shields.io/github/downloads/delgar89/camera-tweaks/total?color=purple&label=All%20Downloads)
 ![GitHub release (latest by date)](https://img.shields.io/github/downloads/delgar89/camera-tweaks/latest/total?color=purple&label=Latest%20Version%20Downloads&sort=semver)
 ![](https://img.shields.io/endpoint?url=https%3A%2F%2Ffoundryshields.com%2Fversion%3Fstyle%3Dflat%26url%3Dhttps%3A%2F%2Fraw.githubusercontent.com%2Fdelgar89%2Fcamera-tweaks%2Fmain%2Fmodule.json)
