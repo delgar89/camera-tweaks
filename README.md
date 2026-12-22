@@ -12,4 +12,4 @@ Do you use Discord for voice chat, but your camera frames show a crossed out mic
 | --- | --- |
 | ![](docs/before.png) | ![](docs/after.png) |
 
-Hiding your own camera was made with people with smaller screen resolutions in mind. It hides your camera and gives you fullscreen. The button for hiding your camera is in the toolbar on the left.
+Hiding your own camera was made with people with smaller screen resolutions in mind. It hides your camera and gives you fullscreen. The button for hiding your camera is in the Scene Controls on the left, under Token Controls.
