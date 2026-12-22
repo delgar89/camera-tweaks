@@ -1,0 +1,7 @@
+/* Muted indicators: Foundry core (.status-muted) and the LiveKit client (.status-remote-muted).
+   The last selector is a fallback; mute buttons in the camera controls stay visible. */
+body.camera-tweaks-hide-mic .camera-view .status-muted,
+body.camera-tweaks-hide-mic .camera-view .status-remote-muted,
+body.camera-tweaks-hide-mic .camera-view i.fa-microphone-slash:not(button *, .control-bar *, .av-control, .av-control *) {
+  display: none !important;
+}
