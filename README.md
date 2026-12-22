@@ -9,6 +9,6 @@
 
 Do you use Discord for voice chat, but your camera frames show a crossed out microphone icon? This module will help you.
 
-<img src="docs/preview.gif" alt="Preview" width="300">
+<img src="docs/no-more.gif" alt="Preview" width="300">
 
 Hiding your own camera was made with people with smaller screen resolutions in mind. It hides your camera and gives you fullscreen. The button for hiding your camera is in the Scene Controls on the left, under Token Controls.
