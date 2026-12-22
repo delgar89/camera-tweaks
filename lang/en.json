@@ -2,20 +2,17 @@
   "camera-tweaks": {
     "settings": {
       "hideMicIcon": {
-        "name": "Hide the muted microphone icon",
-        "hint": "Hides the muted microphone icon on camera frames for everyone in this world. Useful when you talk on Discord and use Foundry only for video."
+        "name": "Hide mic icon"
       },
       "ownCameraButton": {
-        "name": "Show the \"Hide my camera\" button",
-        "hint": "Adds a button to the token controls that hides your own camera frame on your screen. Other users still see you."
+        "name": "Hide camera"
       },
       "fullscreenButton": {
-        "name": "Show the \"Fullscreen\" button",
-        "hint": "Adds a button to the token controls that toggles fullscreen mode. Together with hiding your camera, it frees up space on smaller screens."
+        "name": "Fullscreen"
       }
     },
     "controls": {
-      "ownCamera": "Hide my camera",
+      "ownCamera": "Hide/Show Camera",
       "fullscreen": "Fullscreen"
     }
   }

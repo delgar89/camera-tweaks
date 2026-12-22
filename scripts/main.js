@@ -8,7 +8,6 @@ Hooks.once("init", () => {
   const register = (key, scope, defaultValue, onChange, config = true) => {
     game.settings.register(MODULE_ID, key, {
       name: `${MODULE_ID}.settings.${key}.name`,
-      hint: `${MODULE_ID}.settings.${key}.hint`,
       scope,
       config,
       type: Boolean,

@@ -2,20 +2,17 @@
   "camera-tweaks": {
     "settings": {
       "hideMicIcon": {
-        "name": "Ukryj ikonkę wyciszonego mikrofonu",
-        "hint": "Ukrywa przekreślony mikrofon na okienkach kamer u wszystkich w tym świecie. Przydatne, gdy rozmawiacie przez Discorda, a Foundry służy tylko do obrazu."
+        "name": "Ukrycie ikonki mikrofonu"
       },
       "ownCameraButton": {
-        "name": "Pokaż przycisk „Ukryj moją kamerę”",
-        "hint": "Dodaje do narzędzi tokenów przycisk, który ukrywa okienko Twojej kamery na Twoim ekranie. Inni nadal Cię widzą."
+        "name": "Ukrycie kamery"
       },
       "fullscreenButton": {
-        "name": "Pokaż przycisk „Pełny ekran”",
-        "hint": "Dodaje do narzędzi tokenów przycisk pełnego ekranu. Razem z ukryciem własnej kamery daje więcej miejsca na mniejszych ekranach."
+        "name": "Fullscreen"
       }
     },
     "controls": {
-      "ownCamera": "Ukryj moją kamerę",
+      "ownCamera": "Ukryj/Pokaż Kamerę",
       "fullscreen": "Pełny ekran"
     }
   }

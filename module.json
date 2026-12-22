@@ -1,7 +1,7 @@
 {
   "id": "camera-tweaks",
-  "title": "Camera Tweaks: Hide Mic Icon & Own Camera",
-  "description": "Hides the muted microphone icon on webcam frames and lets you hide your own camera. Includes a fullscreen button to free up space on smaller screens. Useful when your group uses Discord for voice and Foundry or LiveKit only for video.",
+  "title": "Hide Mic Icon, Hide Camera & Fullscreen",
+  "description": "Do you use Discord for voice chat, but your camera frames show a crossed out microphone icon? This module will help you. Hiding your own camera was made with people with smaller screen resolutions in mind. It hides your camera and gives you fullscreen.",
   "version": "1.0.0",
   "compatibility": {
     "minimum": "14",
