@@ -3,7 +3,7 @@
     "settings": {
       "hideMicIcon": {
         "name": "Hide the muted microphone icon",
-        "hint": "Hides the crossed-out microphone on camera frames for everyone in this world. Useful when you talk on Discord and use Foundry only for video."
+        "hint": "Hides the muted microphone icon on camera frames for everyone in this world. Useful when you talk on Discord and use Foundry only for video."
       },
       "ownCameraButton": {
         "name": "Show the \"Hide my camera\" button",
