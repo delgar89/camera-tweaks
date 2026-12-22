@@ -6,8 +6,10 @@
 
 # Camera Tweaks: Hide Mic Icon & Own Camera
 
-Small tweaks for the Foundry VTT camera dock.
-The module is handy when your group talks on Discord and uses Foundry only for video.
+**Do you talk on Discord and use Foundry only for cameras? Tired of the crossed out microphone icon on every camera frame?**
+
+This module hides it, so all you see is your players.
+It also lets you hide your own camera and switch to fullscreen, which frees up space on smaller screens.
 
 ## Features
 
