@@ -1,7 +1,7 @@
 {
   "id": "camera-tweaks",
   "title": "Hide Mic Icon, Hide Camera & Fullscreen",
-  "description": "Do you use Discord for voice chat, but your camera frames show a crossed out microphone icon? This module will help you. Hiding your own camera was made with people with smaller screen resolutions in mind. It hides your camera and gives you fullscreen.",
+  "description": "Do you use Discord for voice chat, but your camera frames show a crossed out microphone icon? This module will help you. Hiding your own camera was made with people with smaller screen resolutions in mind. It hides your camera and gives you fullscreen. The button for hiding your camera is in the toolbar on the left.",
   "version": "1.0.0",
   "compatibility": {
     "minimum": "14",
